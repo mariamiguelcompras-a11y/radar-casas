@@ -1,11 +1,11 @@
 {
- "data": "2026-12-12",
- "encontrados": 1300,
+ "data": "2026-12-13",
+ "encontrados": 1302,
  "novos": 0,
- "atualizados": 60,
- "removidos": 0,
+ "atualizados": 59,
+ "removidos": 1,
  "total": 98,
- "ativos": 80,
+ "ativos": 79,
  "emPlanta": 17,
  "emPlantaNovos": 0
 }
